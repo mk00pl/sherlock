@@ -2,7 +2,6 @@ Airliners
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Chatujme.cz
 GaiaOnline
 GeeksforGeeks
@@ -14,12 +13,12 @@ Instapaper
 LessWrong
 LinkedIn
 Linktree
-LiveJournal
 LushStories
 Open Collective
 OurDJTalk
 PCGamer
 PepperIT
+Pychess
 Rarible
 Reddit
 ReverbNation
@@ -28,7 +27,6 @@ Scribd
 SlideShare
 Splice
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
@@ -36,7 +34,6 @@ Wikipedia
 authorSTREAM
 dailykos
 fixya
-hunting
 igromania
 interpals
 kaskus
