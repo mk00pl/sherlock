@@ -2,7 +2,9 @@ Airliners
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Chatujme.cz
+CyberDefenders
 GaiaOnline
 GeeksforGeeks
 HackerEarth
@@ -15,10 +17,8 @@ LinkedIn
 Linktree
 LushStories
 Open Collective
-OurDJTalk
 PCGamer
 PepperIT
-Pychess
 Rarible
 Reddit
 ReverbNation
@@ -27,6 +27,7 @@ Scribd
 SlideShare
 Splice
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -42,3 +43,4 @@ opennet
 phpRU
 social.tchncs.de
 threads
+xHamster
