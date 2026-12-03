@@ -3,13 +3,14 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Chatujme.cz
-CyberDefenders
 GaiaOnline
 GeeksforGeeks
 HackerEarth
 HackerNews
 Hashnode
+Houzz
 Hubski
 Instapaper
 LessWrong
@@ -19,6 +20,7 @@ LushStories
 Open Collective
 PCGamer
 PepperIT
+Rajce.net
 Rarible
 Reddit
 ReverbNation
@@ -40,7 +42,7 @@ igromania
 interpals
 kaskus
 mercadolivre
+nnRU
 opennet
-phpRU
 social.tchncs.de
 threads
