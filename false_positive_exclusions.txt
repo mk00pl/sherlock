@@ -3,14 +3,11 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Chatujme.cz
 GaiaOnline
 GeeksforGeeks
 HackerEarth
-HackerNews
 Hashnode
-Houzz
 Hubski
 Instapaper
 LessWrong
@@ -20,7 +17,6 @@ LushStories
 Open Collective
 PCGamer
 PepperIT
-Rajce.net
 Rarible
 Reddit
 ReverbNation
@@ -29,7 +25,6 @@ Scribd
 SlideShare
 Splice
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
@@ -37,12 +32,12 @@ Wikipedia
 authorSTREAM
 dailykos
 fixya
-hunting
 igromania
 interpals
 kaskus
 mercadolivre
-nnRU
 opennet
+phpRU
 social.tchncs.de
 threads
+xHamster
