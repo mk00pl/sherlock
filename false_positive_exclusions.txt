@@ -3,6 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Audiojungle
 Chatujme.cz
 GaiaOnline
 GeeksforGeeks
@@ -10,6 +11,7 @@ HackerEarth
 Hashnode
 Hubski
 Instapaper
+Itch.io
 LessWrong
 LinkedIn
 Linktree
@@ -17,7 +19,6 @@ LushStories
 Open Collective
 PCGamer
 PepperIT
-Pornhub
 Rarible
 Reddit
 ReverbNation
@@ -28,11 +29,13 @@ Spotify
 Trakt
 TryHackMe
 Velomania
+Venmo
 Vero
 Wikipedia
 authorSTREAM
 dailykos
 fixya
+hunting
 igromania
 interpals
 kaskus
