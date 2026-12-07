@@ -3,8 +3,9 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
+Blogger
 Chatujme.cz
+CyberDefenders
 GaiaOnline
 GeeksforGeeks
 HackerEarth
@@ -29,7 +30,6 @@ Spotify
 Trakt
 TryHackMe
 Velomania
-Venmo
 Vero
 Wikipedia
 authorSTREAM
@@ -44,3 +44,4 @@ opennet
 phpRU
 social.tchncs.de
 threads
+xHamster
