@@ -3,16 +3,13 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Chatujme.cz
-CyberDefenders
 GaiaOnline
 GeeksforGeeks
 HackerEarth
 Hashnode
 Hubski
 Instapaper
-Itch.io
 LessWrong
 LinkedIn
 Linktree
@@ -27,11 +24,9 @@ Roblox
 Scribd
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 authorSTREAM
 dailykos
 fixya
@@ -41,7 +36,6 @@ interpals
 kaskus
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
 threads
 xHamster
