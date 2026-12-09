@@ -3,7 +3,9 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Championat
 Chatujme.cz
+Dribbble
 GaiaOnline
 GeeksforGeeks
 HackerEarth
@@ -24,6 +26,7 @@ Roblox
 Scribd
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -36,6 +39,6 @@ interpals
 kaskus
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
 threads
-xHamster
