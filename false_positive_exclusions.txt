@@ -5,7 +5,7 @@ Apple Discussions
 Archive.org
 Championat
 Chatujme.cz
-Dribbble
+CyberDefenders
 GaiaOnline
 GeeksforGeeks
 HackerEarth
@@ -30,6 +30,7 @@ Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 authorSTREAM
 dailykos
 fixya
@@ -39,6 +40,5 @@ interpals
 kaskus
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
 threads
