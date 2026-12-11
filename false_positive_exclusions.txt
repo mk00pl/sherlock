@@ -3,6 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Championat
 Chatujme.cz
 CyberDefenders
@@ -16,6 +17,7 @@ LessWrong
 LinkedIn
 Linktree
 LushStories
+Memrise
 Open Collective
 PCGamer
 PepperIT
@@ -40,5 +42,6 @@ interpals
 kaskus
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
 threads
