@@ -3,12 +3,11 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
-CyberDefenders
 GaiaOnline
 GeeksforGeeks
+Gravatar
 HackerEarth
 Hashnode
 Hubski
@@ -28,7 +27,6 @@ Roblox
 Scribd
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
