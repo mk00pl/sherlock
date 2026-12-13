@@ -3,16 +3,15 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Carbonmade
 Championat
 Chatujme.cz
 GaiaOnline
 GeeksforGeeks
-Gravatar
 HackerEarth
 Hashnode
 Hubski
 Instapaper
-LessWrong
 LinkedIn
 Linktree
 LushStories
@@ -27,6 +26,7 @@ Roblox
 Scribd
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -43,3 +43,4 @@ opennet
 phpRU
 social.tchncs.de
 threads
+xHamster
