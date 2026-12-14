@@ -3,13 +3,14 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Carbonmade
 Championat
 Chatujme.cz
 GaiaOnline
 GeeksforGeeks
 HackerEarth
+HackerNews
 Hashnode
+Houzz
 Hubski
 Instapaper
 LinkedIn
@@ -43,4 +44,3 @@ opennet
 phpRU
 social.tchncs.de
 threads
-xHamster
