@@ -8,9 +8,7 @@ Chatujme.cz
 GaiaOnline
 GeeksforGeeks
 HackerEarth
-HackerNews
 Hashnode
-Houzz
 Hubski
 Instapaper
 LinkedIn
