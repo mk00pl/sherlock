@@ -3,16 +3,16 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
-CyberDefenders
 GaiaOnline
 GeeksforGeeks
 HackerEarth
 Hashnode
 Hubski
 Instapaper
+Kongregate
+LessWrong
 LinkedIn
 Linktree
 LushStories
@@ -20,7 +20,6 @@ Memrise
 Open Collective
 PCGamer
 PepperIT
-Pornhub
 Rarible
 Reddit
 ReverbNation
@@ -28,6 +27,7 @@ Roblox
 Scribd
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -40,7 +40,6 @@ igromania
 interpals
 kaskus
 mercadolivre
-nnRU
 opennet
 phpRU
 social.tchncs.de
