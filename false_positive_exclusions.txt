@@ -8,7 +8,6 @@ Championat
 Chatujme.cz
 CyberDefenders
 GaiaOnline
-GeeksforGeeks
 HackerEarth
 Hashnode
 Hubski
@@ -31,6 +30,7 @@ SlideShare
 Spotify
 Trakt
 TryHackMe
+Velog
 Velomania
 Vero
 Wikipedia
@@ -46,3 +46,4 @@ opennet
 phpRU
 social.tchncs.de
 threads
+xHamster
