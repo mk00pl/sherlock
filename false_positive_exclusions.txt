@@ -6,10 +6,11 @@ Archive.org
 Blogger
 Championat
 Chatujme.cz
-CyberDefenders
 GaiaOnline
+GeeksforGeeks
 HackerEarth
 Hashnode
+Houzz
 Hubski
 Instapaper
 Kongregate
@@ -19,6 +20,7 @@ Linktree
 LushStories
 Memrise
 Open Collective
+OurDJTalk
 PCGamer
 PepperIT
 Rarible
@@ -30,7 +32,6 @@ SlideShare
 Spotify
 Trakt
 TryHackMe
-Velog
 Velomania
 Vero
 Wikipedia
@@ -46,4 +47,3 @@ opennet
 phpRU
 social.tchncs.de
 threads
-xHamster
