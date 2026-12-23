@@ -3,7 +3,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 GaiaOnline
@@ -44,6 +43,5 @@ interpals
 kaskus
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
 threads
