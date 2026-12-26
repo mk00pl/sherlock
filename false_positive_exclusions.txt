@@ -3,17 +3,13 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
 Blogger
 Championat
 Chatujme.cz
-CyberDefenders
-DeviantART
 GaiaOnline
 GeeksforGeeks
 HackerEarth
 Hashnode
-Houzz
 Hubski
 Instapaper
 Kongregate
@@ -23,10 +19,8 @@ Linktree
 LushStories
 Memrise
 Open Collective
-OurDJTalk
 PCGamer
 PepperIT
-Pornhub
 Rarible
 Reddit
 ReverbNation
@@ -48,6 +42,7 @@ interpals
 kaskus
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
 threads
 xHamster
