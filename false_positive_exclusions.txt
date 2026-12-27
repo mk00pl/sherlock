@@ -3,13 +3,13 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 GaiaOnline
 GeeksforGeeks
 HackerEarth
 Hashnode
+Houzz
 Hubski
 Instapaper
 Kongregate
@@ -19,6 +19,7 @@ Linktree
 LushStories
 Memrise
 Open Collective
+OurDJTalk
 PCGamer
 PepperIT
 Rarible
@@ -37,12 +38,9 @@ authorSTREAM
 dailykos
 fixya
 hunting
-igromania
 interpals
 kaskus
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
 threads
-xHamster
