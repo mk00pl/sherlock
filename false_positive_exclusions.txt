@@ -8,10 +8,11 @@ Chatujme.cz
 GaiaOnline
 GeeksforGeeks
 HackerEarth
+HackerOne
 Hashnode
-Houzz
 Hubski
 Instapaper
+Itch.io
 Kongregate
 LessWrong
 LinkedIn
@@ -19,7 +20,6 @@ Linktree
 LushStories
 Memrise
 Open Collective
-OurDJTalk
 PCGamer
 PepperIT
 Rarible
@@ -38,9 +38,11 @@ authorSTREAM
 dailykos
 fixya
 hunting
+igromania
 interpals
 kaskus
 mercadolivre
 opennet
 social.tchncs.de
 threads
+xHamster
