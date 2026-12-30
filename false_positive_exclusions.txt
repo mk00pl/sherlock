@@ -6,6 +6,8 @@ Archive.org
 Championat
 Chatujme.cz
 Codecademy
+CyberDefenders
+DMOJ
 GaiaOnline
 GeeksforGeeks
 HackerEarth
@@ -28,7 +30,6 @@ Roblox
 Scribd
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
@@ -42,6 +43,7 @@ interpals
 kaskus
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
 threads
 xHamster
