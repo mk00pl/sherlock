@@ -3,19 +3,17 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 Codecademy
-CyberDefenders
 DMOJ
 GaiaOnline
 GeeksforGeeks
 HackerEarth
 Hashnode
+Houzz
 Hubski
 Instapaper
-Itch.io
 Kongregate
 LessWrong
 LinkedIn
@@ -49,4 +47,3 @@ opennet
 phpRU
 social.tchncs.de
 threads
-xHamster
